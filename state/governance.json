@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:04:34.140Z",
+  "generatedAt": "2026-12-21T01:19:55.928Z",
   "source": "on-chain reads only (FactoryGovernance getters), no database",
   "publicUrl": "https://instaswap.com/security/governance",
   "chains": [
@@ -42,7 +42,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901463
+          "creationUnlockAt": 1797902387
         },
         {
           "tag": "v4",
@@ -77,7 +77,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901463
+          "creationUnlockAt": 1797902387
         },
         {
           "tag": "near-bridge",
@@ -112,7 +112,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901463
+          "creationUnlockAt": 1797902387
         }
       ]
     },
@@ -155,7 +155,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902395
         },
         {
           "tag": "v4",
@@ -190,7 +190,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902395
         }
       ]
     },
@@ -198,7 +198,7 @@
       "chainId": 56,
       "label": "BNB Chain",
       "rpc": "bsc-dataseed.binance.org",
-      "error": null,
+      "error": "request timeout (code=TIMEOUT, version=6.17.0)",
       "factories": [
         {
           "tag": "uniswap-bsc",
@@ -206,8 +206,8 @@
           "generation": "gen11",
           "address": "0xB939DAd5DC4551880B507D9273234aFF0a5655A3",
           "retired": false,
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "request timeout (code=TIMEOUT, version=6.17.0)",
           "version": "11",
           "owner": "0xed46deFe2F54E43DeC0174AdeaE7181B35b3B422",
           "pendingOwner": null,
@@ -241,8 +241,8 @@
           "generation": "gen11",
           "address": "0x7aEAea29f54d26ceb4EAc4dD498cCF66109b6790",
           "retired": false,
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "request timeout (code=TIMEOUT, version=6.17.0)",
           "version": "11",
           "owner": "0xed46deFe2F54E43DeC0174AdeaE7181B35b3B422",
           "pendingOwner": null,
@@ -276,8 +276,8 @@
           "generation": "gen11",
           "address": "0xEADfD738C602f79fb191F4bEe297F944979829D4",
           "retired": false,
-          "stale": false,
-          "error": null,
+          "stale": true,
+          "error": "request timeout (code=TIMEOUT, version=6.17.0)",
           "version": "11",
           "owner": "0xed46deFe2F54E43DeC0174AdeaE7181B35b3B422",
           "pendingOwner": null,
@@ -346,7 +346,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901474
+          "creationUnlockAt": 1797902396
         },
         {
           "tag": "v4",
@@ -381,7 +381,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901474
+          "creationUnlockAt": 1797902396
         }
       ]
     },
@@ -424,7 +424,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902396
         },
         {
           "tag": "v4",
@@ -459,7 +459,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902396
         }
       ]
     },
@@ -502,7 +502,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902395
         },
         {
           "tag": "v4",
@@ -537,7 +537,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902395
         }
       ]
     },
@@ -580,7 +580,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902395
         },
         {
           "tag": "v4",
@@ -615,7 +615,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902395
         }
       ]
     },
@@ -658,7 +658,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901474
+          "creationUnlockAt": 1797902396
         }
       ]
     },
@@ -701,7 +701,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901474
+          "creationUnlockAt": 1797902396
         },
         {
           "tag": "v4",
@@ -736,7 +736,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901474
+          "creationUnlockAt": 1797902396
         }
       ]
     },
@@ -779,7 +779,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902395
         },
         {
           "tag": "v4",
@@ -814,7 +814,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902395
         },
         {
           "tag": "split",
@@ -849,7 +849,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902395
         }
       ]
     },
@@ -892,7 +892,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902392
         },
         {
           "tag": "v4",
@@ -927,7 +927,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902392
         }
       ]
     },
@@ -970,7 +970,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902395
         },
         {
           "tag": "v4",
@@ -1005,7 +1005,7 @@
           "paused": false,
           "refundTimeoutSeconds": 86400,
           "looseningEffectiveAt": null,
-          "creationUnlockAt": 1797901473
+          "creationUnlockAt": 1797902395
         }
       ]
     }
@@ -1014,7 +1014,9 @@
   "summary": {
     "factories": 26,
     "chains": 12,
-    "staleChains": [],
+    "staleChains": [
+      "BNB Chain"
+    ],
     "openSchedules": 0,
     "paused": 0
   }
